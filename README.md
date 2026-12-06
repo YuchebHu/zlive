@@ -4,7 +4,10 @@
 
 > 个人项目。使用公开的 PTP/IP（ISO 15740）、Android MTP 和 BLE GATT 协议，不包含尼康官方代码。
 
-> 内部测试版，暂不对外发布 APK、Release 或 Tag。测试通过后发布第一版 `1.0.0`。
+> 源码公开，当前处于测试阶段：暂不构建/发布 APK、Release 或 Tag。测试通过后发布第一版 `1.0.0`。
+
+- 仓库：<https://github.com/YuchebHu/zlive>
+- Issues：<https://github.com/YuchebHu/zlive/issues>
 
 ---
 
@@ -117,4 +120,4 @@ app/src/main/java/com/yucheb/shutterrelay/
 
 ## License
 
-暂未添加开源许可证，默认保留所有权利。
+[MIT](LICENSE) © 2026 Yucheb Hu
